@@ -17,7 +17,7 @@ st.write("Ask questions about company HR policies.")
 
 REFUSAL_MESSAGE = "I couldn't find this information in the HR policy documents."
 
-PDF_FOLDER = "zyro-dynamics-hr-corpus"
+PDF_FOLDER = "."
 
 @st.cache_resource
 def build_rag_pipeline():
